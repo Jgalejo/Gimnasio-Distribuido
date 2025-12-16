@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnasio Cliente (Nodo 1)</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🏋️ Gimnasio Distribuido</h1>
+            <nav class="nav">
+                <a href="#" onclick="loadPage('member')" class="nav-link">Miembros</a>
+                <a href="#" onclick="loadPage('class')" class="nav-link">Clases</a>
+                <a href="#" onclick="loadPage('schedule')" class="nav-link">Horarios</a> <a href="#" onclick="loadPage('payment')" class="nav-link">Pagos</a>
+                <a href="#" onclick="loadPage('instructor')" class="nav-link">Instructores</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="main container" id="content">
+        <div id="loading" style="text-align:center; padding: 2rem;">
+            <h3>Bienvenido al Nodo Cliente</h3>
+            <p>Seleccione una opción del menú para cargar datos del Servidor (Nodo 2).</p>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>Cliente: localhost:8000 | Servidor: localhost:8080</p>
+        </div>
+    </footer>
+    
+    <script>
+        const SERVER_URL = 'https://planes-lived-independently-julian.trycloudflare.com';
+    </script>
+    <script src="/assets/js/client.js"></script>
+</body>
+</html>
